@@ -2,7 +2,7 @@
   "name": "金魚びより ― 金魚すくいタイピング",
   "short_name": "金魚びより",
   "id": "/",
-  "start_url": "/",
+  "start_url": "/ja/",
   "scope": "/",
   "display": "standalone",
   "lang": "ja",
